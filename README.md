@@ -13,7 +13,7 @@ L’objectif est de proposer une interface simple pour explorer différents type
 
 ## Résultat Visuel
 
-![Exemple de plante générée par le L-System](L-system.png)
+![Exemple de plante générée par le L-System](images/L-system.png)
 
 ---
 
